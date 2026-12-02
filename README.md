@@ -1,35 +1,14 @@
-# EAX管理器 电脑版
+# EAX本子下载器
 
-一个 Windows 桌面漫画客户端：**搜索、看详情、下载到电脑、本地书架、内置阅读器**。
-支持四个来源 —— **JM（禁漫）/ 哔咔 / EH / Pixiv**，结果汇总在同一个列表里，
-下载下来的东西统一进本地书架，不区分来源。
+Windows 电脑版的本子下载器，软件内名称为「EAX管理器」。
 
-> 本项目是纯客户端，不提供任何内容，也不托管任何图片。
->
-> 这是**电脑版**的独立项目，版本号自己走（从 v1.0.0 起）。
-> 手机版（Android）在另一个仓库，两边互不相干：[EAXMAX123/EAXManager](https://github.com/EAXMAX123/EAXManager)
+[下载 Windows v1.3.0](https://github.com/EAXMAX123/eam-update/releases/tag/win-v1.3.0) · [查看本版公开源码和构建说明](https://github.com/EAXMAX123/EAXManager/tree/win-v1.3.0) · [Android 版](https://github.com/EAXMAX123/eam-update/releases/tag/v1.8.1)
 
-## 下载
+完整解压压缩包后运行 EAXManager.exe。旧版 PC 客户端通过本仓库的 update.json 获取更新提示。
 
-最新压缩包在 Releases：[EAXMAX123/EAXManager-PC/releases/latest](https://github.com/EAXMAX123/EAXManager-PC/releases/latest)
+## 旧版源码说明
 
-解压到任意文件夹，双击 `EAXManager.exe` 就能用，不用安装、不写注册表。
-软件自己会检查新版本，联网时会提示，不用每次回来手动找。
-仓库里保留每一个历史版本，出问题可以回滚。
-
-## 版本
-
-当前版本：**v1.0.0**（`buildNumber` = 1）。
-
-电脑版是新开的项目，版本从 1.0.0 重新算起，跟手机版的 1.x 各走各的，
-更新也是分开的：软件只检查电脑版的更新，不会把人指去下安卓包。
-
-改版本号要动两处，保持一致：
-
-1. `pubspec.yaml` → `version: <版本>+N`（N 每次 +1）
-2. `lib/app_info.dart` → `version` / `buildNumber`
-
-出包产物按 `EAXManager-PC-v<版本>.zip` 命名，旧版本保留不删，出问题可以回滚。
+以下内容对应本仓库保留的早期独立 PC 客户端。当前 Windows 版源码见上方链接。
 
 ## 功能
 
