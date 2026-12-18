@@ -1,5 +1,5 @@
 {
-  "version": "1.3.3",
-  "url": "https://github.com/EAXMAX123/eam-update/releases/download/win-v1.3.3/EAXManager-Windows-v1.3.3.zip",
-  "notes": "新增绅士漫画，支持关键词、编号和链接搜索，整章下载后可离线阅读。重试会补下损坏的页面。\nJM 增加备用线路，新版支持在应用内下载并校验官方更新包。请完整解压后运行 EAXManager.exe。"
+  "version": "1.3.4",
+  "url": "https://github.com/EAXMAX123/eam-update/releases/download/win-v1.3.4/EAXManager-Windows-v1.3.4.zip",
+  "notes": "搜索来源集中到一个多选面板。书架按窗口宽度排列封面，关闭封面后显示紧凑列表。下载页支持按任务状态筛选，设置分为七组。\n请完整解压后运行 EAXManager.exe。"
 }

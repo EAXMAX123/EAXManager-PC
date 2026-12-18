@@ -2,7 +2,7 @@
 
 Windows 电脑版的本子下载器，软件内名称为「EAX管理器」。
 
-[下载 Windows v1.3.3](https://github.com/EAXMAX123/eam-update/releases/tag/win-v1.3.3) · [查看本版公开源码和构建说明](https://github.com/EAXMAX123/EAXManager/tree/win-v1.3.3) · [Android 版](https://github.com/EAXMAX123/eam-update/releases/tag/v1.8.4)
+[下载 Windows v1.3.4](https://github.com/EAXMAX123/eam-update/releases/tag/win-v1.3.4) · [查看本版公开源码和构建说明](https://github.com/EAXMAX123/EAXManager/tree/win-v1.3.4) · [Android 版](https://github.com/EAXMAX123/eam-update/releases/tag/v1.8.5)
 
 完整解压压缩包后运行 EAXManager.exe。旧版 PC 客户端通过本仓库的 update.json 获取更新提示。
 
